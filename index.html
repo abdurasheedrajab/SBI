@@ -16,7 +16,149 @@ main{background:#faf9fd;border:8px solid #f5bd25;border-top:0;border-radius:0 0 
 .auth-card button{width:100%;padding:15px;border:0;border-radius:15px;background:linear-gradient(110deg,#ffe45c,#ffb000);font-weight:bold;font-size:17px;margin-top:10px;color:#111a36}
 .auth-switch{background:transparent!important;color:#24345c!important;text-decoration:underline;padding:8px!important}
 #appShell{display:none}
-</style></head><body>
+
+/* PHONE SCREEN DESIGN FIX */
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.app {
+  width: 100%;
+  max-width: 760px;
+  overflow-x: hidden;
+}
+
+header {
+  width: 100%;
+  gap: 8px;
+  padding: 10px;
+}
+
+.brand {
+  min-width: 0;
+  flex: 1;
+  gap: 8px;
+}
+
+.brand > div:last-child {
+  min-width: 0;
+}
+
+.name {
+  font-size: clamp(17px, 5vw, 38px);
+  max-width: 100%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.profile {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  font-size: 25px;
+}
+
+main {
+  width: 100%;
+  min-width: 0;
+  padding: 17px 12px 25px;
+}
+
+.heading {
+  min-width: 0;
+  gap: 12px;
+}
+
+.heading h1 {
+  font-size: clamp(26px, 5.5vw, 42px);
+}
+
+.heading p {
+  font-size: clamp(14px, 3.5vw, 22px);
+}
+
+.product {
+  width: 100%;
+  min-width: 0;
+  gap: 10px;
+  padding: 8px;
+}
+
+.meta {
+  min-width: 0;
+}
+
+.meta strong {
+  font-size: clamp(18px, 4vw, 29px);
+}
+
+.two {
+  width: 100%;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 9px;
+}
+
+.field {
+  min-width: 0;
+  padding: 10px 7px;
+  min-height: 140px;
+}
+
+.label {
+  white-space: normal;
+  font-size: clamp(11px, 2.6vw, 18px);
+  gap: 6px;
+}
+
+.round {
+  width: 39px;
+  height: 39px;
+  font-size: 21px;
+}
+
+.qtybtn {
+  width: clamp(35px, 9vw, 55px);
+  height: 48px;
+  flex-shrink: 0;
+}
+
+.qty {
+  font-size: clamp(27px, 6vw, 40px);
+}
+
+.cash {
+  font-size: clamp(25px, 6vw, 43px);
+  min-width: 0;
+}
+
+.change,
+.customer,
+.sell {
+  width: 100%;
+  min-width: 0;
+}
+
+.customer-title {
+  font-size: clamp(14px, 3.5vw, 21px);
+}
+
+.bottom {
+  width: 100%;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.bottom button {
+  min-width: 0;
+  font-size: clamp(11px, 2.8vw, 16px);
+ }
+                        </style></head><body>
 <div class="auth-screen" id="authScreen"><div class="auth-card">
  <div class="auth-brand">♛ Shop <span>Manager</span></div>
  <div id="createForm"><h2>Create your shop</h2><p>Enter your details to set up your shop.</p>
